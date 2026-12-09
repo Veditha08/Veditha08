@@ -12,9 +12,9 @@
 
 Hi, I'm Veditha — an Information Technology student interested in software engineering, backend systems, and building things that solve real-world problems.
 
-I enjoy working across the stack, especially backend APIs, databases, concurrency, and reliability. I contribute to open-source projects across cloud-native infrastructure and developer tools.
+I enjoy working across the stack, exploring system design, and contributing to open-source software.
 
-Currently learning backend engineering and system design in depth, practicing Data Structures & Algorithms in C++, and exploring AI application architecture.
+Currently deepening my understanding of Data Structures & Algorithms, backend engineering, and cloud-native technologies while experimenting with AI-powered applications.
 
 Outside the terminal: high-altitude mountain trails, travel, and photography.
 
@@ -23,7 +23,7 @@ Outside the terminal: high-altitude mountain trails, travel, and photography.
 ## Tech & Links
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,go,ts,js,py,kotlin,react,nodejs,express,flutter,postgres,linux,git,docker&theme=dark&perline=7" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,ts,js,py,kotlin,react,nodejs,flutter,postgres,linux,git,docker&theme=dark&perline=12" alt="Tech Stack" />
 </p>
 
 <p align="center">
@@ -33,18 +33,6 @@ Outside the terminal: high-altitude mountain trails, travel, and photography.
   <a href="https://www.instagram.com/_veditha.lens_/" target="_blank"><img src="./assets/icons/instagram.svg" width="36" height="36" alt="Instagram" /></a>&nbsp;&nbsp;
   <a href="mailto:veditha888@gmail.com"><img src="./assets/icons/email.svg" width="36" height="36" alt="Email" /></a>
 </p>
-
-## Featured Project
-
-**[Q-flow — Queue & Ticket Management System](https://github.com/Veditha08/Q-flow)**
-
-A full-stack portfolio project for managing service-counter queues, with a customer ticket-tracking interface and a staff dashboard.
-
-- **Stack:** Node.js, Express, PostgreSQL, React and Vite.
-- **Backend:** REST APIs, JWT-based role permissions, ticket state transitions and transaction-safe queue operations.
-- **Reliability & security:** PostgreSQL row-level locking, hashed cancellation tokens, and automated validation, concurrency and security test suites.
-
-[Architecture, screenshots & local setup](https://github.com/Veditha08/Q-flow#readme) · Verified locally; deployment pending.
 
 ## Open Source
 
